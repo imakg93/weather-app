@@ -1,0 +1,7 @@
+<div class="weather-card">
+  <h4>{{ forecast.date | date: 'mediumDate' }}</h4>
+  <img [src]="forecast.icon" [alt]="forecast.description" />
+  <p>{{ forecast.description }}</p>
+  <p>{{ forecast.temperature }}°C</p>
+  <p>{{ forecast.windSpeed }} km/h</p>
+</div>

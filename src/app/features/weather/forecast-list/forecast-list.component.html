@@ -1,0 +1,7 @@
+<div *ngIf="forecasts?.length; else noData" class="forecast-container">
+  <app-forecast-item *ngFor="let forecast of forecasts" [forecast]="forecast"></app-forecast-item>
+</div>
+
+<ng-template #noData>
+    <p class="no-data">No weather forecasts available. Please select a city.</p>
+</ng-template>

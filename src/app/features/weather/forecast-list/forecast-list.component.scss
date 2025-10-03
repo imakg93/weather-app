@@ -1,0 +1,10 @@
+.forecast-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.no-data {
+    text-align: center;
+    font-size: 1.5rem;
+}

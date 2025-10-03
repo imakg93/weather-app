@@ -1,0 +1,3 @@
+<app-city-selector (cityChanged)="loadWeather($event)"></app-city-selector>
+<app-forecast-list [forecasts]="forecasts"></app-forecast-list>
+<app-loader [show]="loading"></app-loader>

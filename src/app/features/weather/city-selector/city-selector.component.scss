@@ -1,0 +1,14 @@
+.dropdown-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem;
+    .label {
+        margin-right: 6px;
+    }
+    .city-dropdown {
+        padding: 0.325rem;
+        border: 2px solid #000;
+        border-radius: 6px;
+    }
+}

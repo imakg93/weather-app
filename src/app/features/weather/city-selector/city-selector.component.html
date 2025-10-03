@@ -1,0 +1,9 @@
+<div class="dropdown-container">
+    <label for="city" class="label">Select City</label>
+    <select id="city" [(ngModel)]="selectedCity" (change)="onCitySelection()" class="city-dropdown">
+        <option value=null disabled selected hidden>Select a City</option>
+         @for(city of cities; track city.id) {
+            <option [value]="city.name">{{city.name}}</option>
+         }
+    </select>
+</div>
